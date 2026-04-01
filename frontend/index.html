@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Based Non-Invasive Anemia Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="app.js"></script>
+  <nav class="navbar">
+        <div class="logo">AI Anemia Detector</div>
+        <div class="nav-buttons" id="navButtons">
+            <butt  on class="btn btn-login" id="btnLogin">Login</button>
+            <button class="btn btn-signup" id="btnSignup">Sign Up</button>
+        </div>
+        <div class="user-info" id="userInfo" style="display: none;">
+            <span id="userName"></span>
+            <button class="btn btn-logout" id="btnLogout">Logout</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>AI-BASED NON-INVASIVE ANEMIA DETECTION</h1>
+        <p>Non-invasive anemia detection using conjunctiva images captured with a smartphone and analyzed using machine learning & deep learning models</p>
+    </section>
+
+    <div class="feature-cards">
+        <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>Smartphone Based</h3>
+            <p>Simply capture conjunctiva images using your smartphone camera for instant analysis and results.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🤖</div>
+            <h3>AI-Powered Analysis</h3>
+            <p>Advanced machine learning and deep learning models ensure accurate anemia detection.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Non-Invasive</h3>
+            <p>No needles, no blood tests. Quick, painless, and accessible anemia screening for everyone.</p>
+        </div>
+    </div>
+
+    <section class="cta-section">
+        <h2>Ready to Get Started?</h2>
+        <button class="btn-cta" id="btnCtaSignup">Create Free Account</button>
+    </section>
+
+    <section class="upload-section">
+        <div class="upload-container">
+            <h2>Upload Conjunctiva Image</h2>
+            <p>Upload an image for instant AI-powered anemia detection</p>
+            <div class="upload-box" id="uploadBox">
+                <div class="upload-icon">📤</div>
+                <p>Click to upload or drag and drop</p>
+                <span>PNG, JPG, JPEG (Max 10MB)</span>
+            </div>
+            <input type="file" id="fileInput" accept="image/*" style="display: none;">
+            <div id="previewContainer" style="display: none;">
+                <img id="imagePreview" alt="Preview">
+                <button class="btn-analyze" id="btnAnalyze">Analyze Image</button>
+                <button class="btn-remove" id="btnRemove">Remove</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeLogin">&times;</span>
+            <h2>Welcome Back</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="login-email">Email or Phone</label>
+                    <input type="text" id="login-email" required placeholder="Enter your email or phone">
+                </div>
+                <button type="submit" class="btn-submit">Send OTP</button>
+            </form>
+            <div class="switch-form">
+                Don't have an account? <a id="switchToSignup">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeSignup">&times;</span>
+            <h2>Create Account</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" required placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email or Phone</label>
+                    <input type="text" id="signup-email" required placeholder="Enter your email or phone">
+                </div>
+                <button type="submit" class="btn-submit">Send OTP</button>
+            </form>
+            <div class="switch-form">
+                Already have an account? <a id="switchToLogin">Login</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+    
+    <div class="success-popup" id="successPopup">
+        <div class="success-icon">✨</div>
+        <h2 id="successTitle">Success!</h2>
+        <p id="successMessage">Your account has been created</p>
+    </div>
+</body>
+</html>
