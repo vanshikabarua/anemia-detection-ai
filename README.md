@@ -2,7 +2,8 @@
 
 # Overview
 This project is a deep learning-based system for detecting anemia from conjunctiva images.
-The model is trained to classify images into two categories: anemic and non-anemic.
+The model is trained to classify images into two categories: anemic and normal.
+The model leverages transfer learning to improve performance on a limited dataset.
 
 # Features
 * Binary classification of anemia using image data
